@@ -1,10 +1,7 @@
 ﻿using ExceptionTest;
 using System;
 
-
-Console.WriteLine("Hello World!");
 FugtighedsMåling fugtighedsMåling = new FugtighedsMåling();
-
 
 try
 {
